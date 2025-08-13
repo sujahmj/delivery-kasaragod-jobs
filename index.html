@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Delivery Job Vacancies - Kasaragod</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1 class="logo">Delivery Jobs Kasaragod</h1>
+      <nav class="nav">
+        <a href="#home">Home</a>
+        <a href="#vacancies">Vacancies</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button class="menu-toggle" aria-label="Open menu">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="container">
+        <h2>Join Our Delivery Team</h2>
+        <p>We are hiring delivery staff in Kasaragod. Apply now and start your career!</p>
+        <a class="btn" href="#vacancies">View Vacancies</a>
+      </div>
+    </section>
+
+    <section id="vacancies" class="container card">
+      <h3>Current Vacancies</h3>
+      <ul class="services-list">
+        <li>
+          <strong>Delivery Executive</strong>
+          <p>Location: Kasaragod</p>
+          <p>Full-time and part-time roles available.</p>
+        </li>
+        <li>
+          <strong>Package Handler</strong>
+          <p>Location: Kasaragod</p>
+          <p>Assist in sorting and preparing parcels for delivery.</p>
+        </li>
+      </ul>
+      <p>Eligibility: 18+ years, valid ID proof, own vehicle preferred.</p>
+    </section>
+
+    <section id="contact" class="container card">
+      <h3>Contact Us</h3>
+      <p>📞 Phone: <a href="tel:+918921542399">8921542399</a></p>
+      <p>💬 WhatsApp: <a href="https://wa.me/918921542399" target="_blank">Chat on WhatsApp</a></p>
+      <p>Email: <a href="mailto:you@example.com">you@example.com</a></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Delivery Jobs Kasaragod — All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    // small JS for menu + year
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const btn = document.querySelector('.menu-toggle');
+    const nav = document.querySelector('.nav');
+    btn.addEventListener('click', () => nav.classList.toggle('open'));
+  </script>
+</body>
+</html>
